@@ -1,0 +1,41 @@
+{
+  "id": "./",
+  "name": "نَعتزم: يومك على مواقيت الصلاة",
+  "short_name": "نَعتزم",
+  "description": "رتّب يومك ومهامك على مواقيت الصلاة، بلا إعلانات ولا حساب.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f3d3e",
+  "theme_color": "#0f3d3e",
+  "categories": [
+    "productivity",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "./icons/green-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/green-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/green-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "كيف كان يومك؟",
+      "url": "./?review=1"
+    }
+  ]
+}
